@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ios_surface"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lumina Pro Settings"
+            android:textColor="@color/ios_yellow"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- UI Accent Color Tint Theme -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="UI Accent Tint Theme" android:textColor="@color/ios_gray" android:textSize="12sp"/>
+        <RadioGroup android:id="@+id/rgAccentTheme" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <RadioButton android:id="@+id/rbThemeYellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Apple Yellow" android:textColor="@color/ios_yellow"/>
+            <RadioButton android:id="@+id/rbThemeWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pure White" android:textColor="@color/ios_white"/>
+            <RadioButton android:id="@+id/rbThemeGray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Titanium Light Gray" android:textColor="@color/ios_light_gray"/>
+            <RadioButton android:id="@+id/rbThemeGreen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Emerald Green" android:textColor="@color/ios_green"/>
+            <RadioButton android:id="@+id/rbThemeBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ice Blue" android:textColor="@color/ios_blue"/>
+        </RadioGroup>
+
+        <!-- Video & Stabilization -->
+        <Switch android:id="@+id/swVideoEis" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:text="Electronic Image Stabilization (EIS)" android:textColor="@color/ios_white" />
+
+        <!-- Composition Grid -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Composition Grid" android:textColor="@color/ios_gray" android:textSize="12sp"/>
+        <RadioGroup android:id="@+id/rgGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbGridOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Off" android:textColor="@color/ios_white"/>
+            <RadioButton android:id="@+id/rbGrid3x3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3x3" android:textColor="@color/ios_white"/>
+            <RadioButton android:id="@+id/rbGridGolden" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Golden" android:textColor="@color/ios_white"/>
+        </RadioGroup>
+
+        <Switch android:id="@+id/swHorizonLevel" android:layout_width="match_parent" android:layout_height="40dp" android:text="Horizon Level Line" android:textColor="@color/ios_white" />
+        <Switch android:id="@+id/swShutterSound" android:layout_width="match_parent" android:layout_height="40dp" android:text="Apple Shutter Sound" android:textColor="@color/ios_white" />
+        <Switch android:id="@+id/swMirrorFront" android:layout_width="match_parent" android:layout_height="40dp" android:text="Mirror Front Camera" android:textColor="@color/ios_white" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Focus Peaking Color" android:textColor="@color/ios_gray" android:textSize="12sp"/>
+        <RadioGroup android:id="@+id/rgPeakingColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbPeakGreen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Green" android:textColor="@color/ios_green"/>
+            <RadioButton android:id="@+id/rbPeakRed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Red" android:textColor="@color/ios_red"/>
+            <RadioButton android:id="@+id/rbPeakYellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yellow" android:textColor="@color/ios_yellow"/>
+        </RadioGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Sensor Match Calibration (Moto G31 Fine-Tune)" android:textColor="@color/ios_yellow" android:textSize="12sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvSensorWarmth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Warmth Offset: 0" android:textColor="@color/ios_white" android:textSize="11sp"/>
+        <SeekBar android:id="@+id/seekSensorWarmth" android:layout_width="match_parent" android:layout_height="28dp" android:max="100" android:progress="50"/>
+
+        <TextView android:id="@+id/tvSensorTint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tint Offset: 0" android:textColor="@color/ios_white" android:textSize="11sp"/>
+        <SeekBar android:id="@+id/seekSensorTint" android:layout_width="match_parent" android:layout_height="28dp" android:max="100" android:progress="50"/>
+
+        <!-- About App & Developer Button -->
+        <TextView
+            android:id="@+id/btnOpenAbout"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_glass_pill"
+            android:gravity="center"
+            android:text="ⓘ About Lumina Pro • SAROTECH"
+            android:textColor="@color/ios_white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

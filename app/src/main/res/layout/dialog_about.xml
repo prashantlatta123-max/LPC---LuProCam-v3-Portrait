@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ios_surface"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LUMINA PRO"
+        android:textColor="@color/ios_yellow"
+        android:textSize="20sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Version 3.0.0 • Moto G31 Portrait &amp; Pro Engine"
+        android:textColor="@color/ios_gray"
+        android:textSize="12sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="14dp"
+        android:background="@color/ios_divider" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Developer: Prashant Latta"
+        android:textColor="@color/ios_white"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Brand / Studio: SAROTECH"
+        android:textColor="@color/ios_light_gray"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Engine Highlights:
+• Direct AI Portrait Mode + 5 Optical Bokeh Styles (Creamy, Swirly Biotar, Cinematic Flare, Soap Bubble, Hexagonal) &amp; f/1.4–f/8.0
+• Camera2 Multi-Lens (Main, 0.5x Ultra-Wide, Macro, 5x)
+• OpenGL ES 3.0 Zero-Lag GPU Color Engine
+• Live Apple True Tone + Snapseed Ambiance + 8-Color HSL
+• Live-Graded Video Recording + Hardware EIS
+• Master Presets &amp; 3D .cube LUT Support"
+        android:textColor="@color/ios_gray"
+        android:textSize="12sp"
+        android:lineSpacingExtra="3dp" />
+</LinearLayout>
